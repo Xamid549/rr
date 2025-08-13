@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1220px;
+    margin: 0 auto;
+}
+
+body{
+    background: #FFF2E1;
+
+}
+header{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px 0;
+}
+
+header nav ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    
+}
+header nav ul li a{
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+}
+.btn{
+    background: #FFFFFF;
+    box-shadow: 0px 20px 24px 0px #00000008;
+  border: none;
+  width: 160px;
+  height: 60px;
+  border-radius: 80px;
+  font-size: 24px;
+}
+.btn2{
+    background: #F48C06;
+
+    box-shadow: 0px 20px 24px 0px #00000008;
+  border: none;
+  width: 160px;
+  height: 60px;
+  border-radius: 80px;
+  font-size: 24px;
+  color: white;
+}
+
+main{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.text_box h1 span{
+    color: #F48C06;
+        
+}
+
+.text_box h1{
+    font-size: 54px;
+    color: #2F327D;
+    width: 681px;
+
+}
+.text_box p{
+    font-family: Nunito Sans;
+font-weight: 400;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 160%;
+letter-spacing: 0%;
+width: 523px;
+padding: 50px 0;
+
+}
+
+.text_box .btn3{
+    width: 220px;
+    height: 80px;
+    border-radius: 80px;
+    border: none;
+    background: #F48C06;
+   color: white;
+   font-size: 27px;
+}
